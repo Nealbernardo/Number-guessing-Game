@@ -1,42 +1,37 @@
-# Number Guessing Game: Lives & Hot-Cold Edition
+# Number Guessing Game
 
-**[▶ Live demo](https://nealbernardo.github.io/Number-guessing-Game/)**
-
-A take on the classic guessing game, written in JavaScript. The game picks a secret number from 1 to 100 and you have 7 lives to find it. After each wrong guess it tells you whether to go higher or lower, and a temperature meter shows how close you were.
-
-![Number Guessing Game](screenshot.png)
+A classic number guessing game that runs in the terminal, written in Java. The computer picks a secret number from 1 to 100, and you keep guessing until you find it.
 
 ## How to play
 
-1. Type a number from 1 to 100 and press **Guess**.
-2. If you're wrong, you lose a life. The game tells you to go higher or lower, and the temperature meter goes from cold to hot the closer you get.
-3. Stuck? Press **Hint** for a clue. It costs 1 life.
-4. Find the number before your 7 lives run out to win the round.
-
-Press **Restart** whenever you want a new number.
+1. Type a number from 1 to 100 and press Enter.
+2. The game tells you if your guess is too low or too high.
+3. Keep guessing until you get it right. The game then shows how many tries it took and gives you a rating.
+4. Type `yes` to play again, or anything else to quit.
 
 ## Features
 
-- Higher or lower feedback after every wrong guess
-- 7 lives per round, shown at the top of the window
-- A temperature meter that rates how close each guess was
-- A score that goes up each time you win
-- A guess history listing every number you've tried in the round
-- Hints that cost a life
-- A restart button for a fresh round
-- Input checks, so only whole numbers from 1 to 100 are accepted
-- A dark theme with color-coded feedback
+- Too low or too high feedback after every guess
+- A warning if your guess is outside 1 to 100
+- A count of how many guesses you made
+- A rating at the end: 3 guesses or fewer, 7 or fewer, or more
+- A play again option
 
 ## Tech stack
 
-JavaScript, with HTML and CSS for the layout. There are no frameworks and no build step.
+Java, using `Scanner` for keyboard input and `Random` for the secret number. No libraries or build tools.
 
 ## Running it
 
+You need the Java JDK (version 8 or newer).
+
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/number-guessing-game.git
+   git clone https://github.com/Nealbernardo/number-guessing-game.git
+   cd number-guessing-game
    ```
-2. Open `index.html` in your browser.
-
-If you're editing the code, open the folder in VS Code and use the Live Server extension so the page reloads when you save.
+2. Compile and run:
+   ```bash
+   javac NumberGuessingGame.java
+   java NumberGuessingGame
+   ```
