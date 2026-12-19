@@ -1,5 +1,7 @@
 # Number Guessing Game: Lives & Hot-Cold Edition
 
+**[▶ Live demo](https://nealbernardo.github.io/Number-guessing-Game/)**
+
 A take on the classic guessing game, written in JavaScript. The game picks a secret number from 1 to 100 and you have 7 lives to find it. After each wrong guess it tells you whether to go higher or lower, and a temperature meter shows how close you were.
 
 ![Number Guessing Game](screenshot.png)
